@@ -538,11 +538,12 @@ init();
 .orgNode.owner{display:inline-block;background:#f1eaf6;border-color:#e5d8ef;border-top-color:var(--purple);font-weight:900;min-width:210px}
 .orgNode.manager{display:inline-block;background:#edf4e4;border-top-color:var(--leaf-dark);min-width:260px}
 .orgStem{height:22px;width:2px;background:#a9b99a;margin:auto}
-.orgBranches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;position:relative}
-.orgBranches:before{content:"";position:absolute;top:-1px;left:10%;right:10%;height:2px;background:#a9b99a}
+.orgBranches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;position:relative}
+.orgBranches:before{content:"";position:absolute;top:-1px;left:calc((100% - 18px)/6);right:calc((100% - 18px)/6);height:2px;background:#a9b99a}
 .orgBranches .orgNode{position:relative;margin-top:20px}
+@media(min-width:851px){.orgChart~.adminGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .orgBranches .orgNode:before{content:"";position:absolute;top:-21px;left:50%;height:20px;width:2px;background:#a9b99a}
-@media(max-width:850px){.orgBranches{grid-template-columns:repeat(2,minmax(0,1fr))}.orgBranches:before{display:none}.orgBranches .orgNode{margin-top:0}.orgBranches .orgNode:before{display:none}}
+@media(max-width:850px){.orgBranches{grid-template-columns:1fr}.orgBranches:before{display:none}.orgBranches .orgNode{margin-top:0}.orgBranches .orgNode:before{display:none}}
 @media(max-width:480px){.orgBranches{grid-template-columns:1fr}.orgNode.manager{min-width:0;width:100%}.orgChart{padding:12px}}
 .adminShell .btn{margin-top:5px}
 @media(max-width:720px){.adminGrid{grid-template-columns:1fr}.adminFormGrid{grid-template-columns:1fr}.adminBody{padding:14px}.adminTable{display:block;overflow-x:auto;white-space:nowrap}.navActions #adminOpen{font-size:.75rem;padding:8px 10px}}
